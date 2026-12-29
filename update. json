@@ -2,7 +2,7 @@
   "latestVersion": "1.2",
   "latestVersionCode": 3,
   "apkDownloadUrl": "https://github.com/yogeshpawar2222r-sys/PixCut-Updates/releases/download/V1.2/pixcut-v1.2.apk",
-    "apkSha256:"699cf358c0b4717b540a16eca1c3e82ae55b98b30e8d85b59145f17194b02b61",
+  "apkSha256": "699cf358c0b4717b540a16eca1c3e82ae55b98b30e8d85b59145f17194b02b61",
   "releaseNotes": [
     "Direct APK Auto Update System with HTTPS config and SHA-256 checksum verification",
     "Package name, versionCode upgrade, and signing certificate verification before install",
