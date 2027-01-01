@@ -2,7 +2,7 @@
   "latestVersion": "1.8",
   "latestVersionCode": 9,
   "apkDownloadUrl": "https://github.com/yogeshpawar2222r-sys/PixCut-Updates/releases/download/V1.8/app-debug.2.apk",
-  "apkSha256": 8db3025599965190d033c5e3ec6eb9ddfe227b638a9a796e366a4d3200ac52da",
+  "apkSha256": "8db3025599965190d033c5e3ec6eb9ddfe227b638a9a796e366a4d3200ac52da",
   "releaseNotes": [
     "Smart Auto-Beat Sync for automatic beat-matched cuts",
     "One-Tap Cut and Motion Presets for faster video editing",
