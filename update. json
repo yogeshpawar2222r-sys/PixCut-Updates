@@ -1,15 +1,15 @@
 {
-  "latestVersion": "1.7",
-  "latestVersionCode": 8,
-  "apkDownloadUrl": "https://github.com/yogeshpawar2222r-sys/PixCut-Updates/releases/download/V1.7/pixcut-v1.7.apk",
-  "apkSha256": "64323c1c38ff818f5f721f6d5b0a4116a8e05dffe200e3a93360e516de688b59",
+  "latestVersion": "1.8",
+  "latestVersionCode": 9,
+  "apkDownloadUrl": "https://github.com/yogeshpawar2222r-sys/PixCut-Updates/releases/download/V1.8/app-debug.2.apk",
+  "apkSha256":8db3025599965190d033c5e3ec6eb9ddfe227b638a9a796e366a4d3200ac52da",
   "releaseNotes": [
-    "CapCut-style Export Settings screen (Video, GIF, LIVE Photo, AI UHD)",
-    "Up to 4K resolution, 60 FPS, 100 Mbps bitrate, and Optical flow support",
-    "Export Options sheet with direct TikTok and Instagram sharing",
-    "Full-screen live Export Progress view with Play, Share, and Open Gallery actions"
+    "Smart Auto-Beat Sync for automatic beat-matched cuts",
+    "One-Tap Cut and Motion Presets for faster video editing",
+    "New Cinematic LUTs color grading collection",
+    "Canvas Blur Auto-Fit for instant aspect ratio framing"
   ],
   "mandatoryUpdate": false,
   "minimumSupportedVersion": 1,
-  "releaseDate": "2026-12-30"
+  "releaseDate": "2027-01-01"
 }
